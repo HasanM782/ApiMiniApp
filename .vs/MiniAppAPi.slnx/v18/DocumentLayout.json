@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hesen_ohihheu\\source\\repos\\MiniAppAPi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A57C8076-DBCA-4E2A-860D-84FC2AEEA9D8}|MiniAppAPi\\MiniAppAPi.csproj|c:\\users\\hesen_ohihheu\\source\\repos\\miniappapi\\miniappapi\\entities\\organizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57C8076-DBCA-4E2A-860D-84FC2AEEA9D8}|MiniAppAPi\\MiniAppAPi.csproj|solutionrelative:miniappapi\\entities\\organizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57C8076-DBCA-4E2A-860D-84FC2AEEA9D8}|MiniAppAPi\\MiniAppAPi.csproj|c:\\users\\hesen_ohihheu\\source\\repos\\miniappapi\\miniappapi\\entities\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57C8076-DBCA-4E2A-860D-84FC2AEEA9D8}|MiniAppAPi\\MiniAppAPi.csproj|solutionrelative:miniappapi\\entities\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57C8076-DBCA-4E2A-860D-84FC2AEEA9D8}|MiniAppAPi\\MiniAppAPi.csproj|c:\\users\\hesen_ohihheu\\source\\repos\\miniappapi\\miniappapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57C8076-DBCA-4E2A-860D-84FC2AEEA9D8}|MiniAppAPi\\MiniAppAPi.csproj|solutionrelative:miniappapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57C8076-DBCA-4E2A-860D-84FC2AEEA9D8}|MiniAppAPi\\MiniAppAPi.csproj|c:\\users\\hesen_ohihheu\\source\\repos\\miniappapi\\miniappapi\\data\\configuration\\apiconfirugation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57C8076-DBCA-4E2A-860D-84FC2AEEA9D8}|MiniAppAPi\\MiniAppAPi.csproj|solutionrelative:miniappapi\\data\\configuration\\apiconfirugation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57C8076-DBCA-4E2A-860D-84FC2AEEA9D8}|MiniAppAPi\\MiniAppAPi.csproj|c:\\users\\hesen_ohihheu\\source\\repos\\miniappapi\\miniappapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57C8076-DBCA-4E2A-860D-84FC2AEEA9D8}|MiniAppAPi\\MiniAppAPi.csproj|solutionrelative:miniappapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A57C8076-DBCA-4E2A-860D-84FC2AEEA9D8}|MiniAppAPi\\MiniAppAPi.csproj|c:\\users\\hesen_ohihheu\\source\\repos\\miniappapi\\miniappapi\\entities\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A57C8076-DBCA-4E2A-860D-84FC2AEEA9D8}|MiniAppAPi\\MiniAppAPi.csproj|solutionrelative:miniappapi\\entities\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 229,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hesen_ohihheu\\source\\repos\\MiniAppAPi\\MiniAppAPi\\Program.cs",
+              "RelativeDocumentMoniker": "MiniAppAPi\\Program.cs",
+              "ToolTip": "C:\\Users\\hesen_ohihheu\\source\\repos\\MiniAppAPi\\MiniAppAPi\\Program.cs",
+              "RelativeToolTip": "MiniAppAPi\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:09:21.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApiConfirugation.cs",
+              "DocumentMoniker": "C:\\Users\\hesen_ohihheu\\source\\repos\\MiniAppAPi\\MiniAppAPi\\Data\\Configuration\\ApiConfirugation.cs",
+              "RelativeDocumentMoniker": "MiniAppAPi\\Data\\Configuration\\ApiConfirugation.cs",
+              "ToolTip": "C:\\Users\\hesen_ohihheu\\source\\repos\\MiniAppAPi\\MiniAppAPi\\Data\\Configuration\\ApiConfirugation.cs",
+              "RelativeToolTip": "MiniAppAPi\\Data\\Configuration\\ApiConfirugation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:40:39.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hesen_ohihheu\\source\\repos\\MiniAppAPi\\MiniAppAPi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MiniAppAPi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\hesen_ohihheu\\source\\repos\\MiniAppAPi\\MiniAppAPi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MiniAppAPi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:38:56.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\hesen_ohihheu\\source\\repos\\MiniAppAPi\\MiniAppAPi\\Entities\\Ticket.cs",
+              "RelativeDocumentMoniker": "MiniAppAPi\\Entities\\Ticket.cs",
+              "ToolTip": "C:\\Users\\hesen_ohihheu\\source\\repos\\MiniAppAPi\\MiniAppAPi\\Entities\\Ticket.cs",
+              "RelativeToolTip": "MiniAppAPi\\Entities\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:37:23.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Event.cs",
+              "DocumentMoniker": "C:\\Users\\hesen_ohihheu\\source\\repos\\MiniAppAPi\\MiniAppAPi\\Entities\\Event.cs",
+              "RelativeDocumentMoniker": "MiniAppAPi\\Entities\\Event.cs",
+              "ToolTip": "C:\\Users\\hesen_ohihheu\\source\\repos\\MiniAppAPi\\MiniAppAPi\\Entities\\Event.cs",
+              "RelativeToolTip": "MiniAppAPi\\Entities\\Event.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAA5wBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:35:08.488Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Organizer.cs",
+              "DocumentMoniker": "C:\\Users\\hesen_ohihheu\\source\\repos\\MiniAppAPi\\MiniAppAPi\\Entities\\Organizer.cs",
+              "RelativeDocumentMoniker": "MiniAppAPi\\Entities\\Organizer.cs",
+              "ToolTip": "C:\\Users\\hesen_ohihheu\\source\\repos\\MiniAppAPi\\MiniAppAPi\\Entities\\Organizer.cs",
+              "RelativeToolTip": "MiniAppAPi\\Entities\\Organizer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-02T09:32:29.42Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
